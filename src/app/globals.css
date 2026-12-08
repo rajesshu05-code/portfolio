@@ -14,8 +14,23 @@
   --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
 }
 
-/* Default Theme: Obsidian Emerald × Electric Cyan */
+/* Default Theme: Obsidian Amber × Coral Rose */
 :root,
+html[data-theme="amber"] {
+  color-scheme: dark;
+  --bg-paper: #0F0B09;
+  --bg-surface: #1A1411;
+  --ink-primary: #FAF3EB;
+  --ink-muted: #B5A394;
+  --accent-primary: #F59E0B;
+  --accent-secondary: #FB7185;
+  --border-hairline: #31251E;
+  --svg-canvas: #130E0C;
+  --svg-grid: #29201A;
+  --svg-axis: #4E3C30;
+}
+
+/* Theme 1: Obsidian Emerald × Electric Cyan */
 html[data-theme="emerald"] {
   color-scheme: dark;
   --bg-paper: #090D0B;
@@ -43,21 +58,6 @@ html[data-theme="cobalt"] {
   --svg-canvas: #0B1120;
   --svg-grid: #19243B;
   --svg-axis: #33486E;
-}
-
-/* Theme 3: Obsidian Amber × Coral Rose */
-html[data-theme="amber"] {
-  color-scheme: dark;
-  --bg-paper: #0F0B09;
-  --bg-surface: #1A1411;
-  --ink-primary: #FAF3EB;
-  --ink-muted: #B5A394;
-  --accent-primary: #F59E0B;
-  --accent-secondary: #FB7185;
-  --border-hairline: #31251E;
-  --svg-canvas: #130E0C;
-  --svg-grid: #29201A;
-  --svg-axis: #4E3C30;
 }
 
 /* Theme 4: Deep Teal × Lime Spark */

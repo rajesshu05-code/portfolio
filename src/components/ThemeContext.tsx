@@ -86,8 +86,8 @@ interface ThemeContextValue {
 }
 
 const ThemeContext = createContext<ThemeContextValue>({
-  theme: THEMES[0],
-  themeId: "emerald",
+  theme: THEMES[2],
+  themeId: "amber",
   setThemeId: () => {},
   cycleTheme: () => {},
 });
@@ -95,20 +95,10 @@ const ThemeContext = createContext<ThemeContextValue>({
 const STORAGE_KEY = "rk-portfolio-theme";
 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
-  const [themeId, setThemeIdState] = useState<ThemeId>("emerald");
+  const [themeId, setThemeIdState] = useState<ThemeId>("amber");
 
   useEffect(() => {
-    try {
-      const saved = window.localStorage.getItem(STORAGE_KEY) as ThemeId | null;
-      if (saved && THEMES.some((t) => t.id === saved)) {
-        setThemeIdState(saved);
-        document.documentElement.setAttribute("data-theme", saved);
-      } else {
-        document.documentElement.setAttribute("data-theme", "emerald");
-      }
-    } catch {
-      document.documentElement.setAttribute("data-theme", "emerald");
-    }
+    document.documentElement.setAttribute("data-theme", "amber");
   }, []);
 
   const setThemeId = (id: ThemeId) => {
@@ -127,7 +117,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     setThemeId(next.id);
   };
 
-  const theme = THEMES.find((t) => t.id === themeId) ?? THEMES[0];
+  const theme = THEMES.find((t) => t.id === themeId) ?? THEMES[2];
 
   return (
     <ThemeContext.Provider value={{ theme, themeId, setThemeId, cycleTheme }}>

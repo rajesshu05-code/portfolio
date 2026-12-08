@@ -1,6 +1,6 @@
 # Rajesh Kanagaraj — AI/ML Engineer Portfolio
 
-A clean, minimal Next.js portfolio styled in **Obsidian Dual-Accent Dark Mode** with a live interactive 4-theme switcher (`Emerald × Cyan`, `Cobalt × Violet`, `Amber × Rose`, `Teal × Lime`), subtle cursor spotlight, tactile floating 3D-tilt cards, a magnetic bottom dock, Projects, an interactive 2D **Vector Geometry** visualizer, Experience, Skills, Contact, and a streaming **Ask AI** assistant powered by `@google/genai` (`gemini-4-hydrogen`) with local fallback.
+A clean, minimal Next.js portfolio styled in **Obsidian Amber × Rose Dark Mode** (`#0F0B09` / `#1A1411` / `#FAF3EB` / `#F59E0B` / `#FB7185`) featuring subtle cursor spotlight, tactile forward-floating cards, a magnetic bottom dock, Projects, an interactive 2D **Vector Geometry** visualizer, Experience, Skills, Contact, and a streaming **Ask AI** assistant powered by `@google/genai` (`gemini-4-hydrogen`) with local fallback.
 
 ## Run Locally
 

@@ -16,12 +16,10 @@ import {
   Layers,
   Linkedin,
   Mail,
-  Palette,
   Sparkles,
   User,
 } from "lucide-react";
 import { PROFILE } from "@/data/profile";
-import { useTheme } from "./ThemeContext";
 
 interface FloatingDockProps {
   onOpenAskDrawer: (initialQuery?: string) => void;
@@ -132,7 +130,6 @@ function DockIcon({
 }
 
 export default function FloatingDock({ onOpenAskDrawer }: FloatingDockProps) {
-  const { theme, cycleTheme } = useTheme();
   const prefersReducedMotion = useReducedMotion();
   const [hasFinePointer, setHasFinePointer] = useState(false);
   const mouseX = useMotionValue(Infinity);
@@ -162,13 +159,6 @@ export default function FloatingDock({ onOpenAskDrawer }: FloatingDockProps) {
       icon: Sparkles,
       accent: true,
       onClick: () => onOpenAskDrawer(),
-    },
-    {
-      id: "theme",
-      label: `Theme: ${theme.name}`,
-      icon: Palette,
-      accent2: true,
-      onClick: cycleTheme,
     },
   ];
 
